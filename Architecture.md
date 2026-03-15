@@ -1,4 +1,4 @@
-### Architecture
+### Spring Security Oauth2 Architecture
 - Spring Security OAuth2 Resource Server
 - Spring Security OAuth2 Client
 - Spring Security OAuth2 Authorization Server
