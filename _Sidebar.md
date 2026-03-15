@@ -1,2 +1,2 @@
-[Open Id spec] (Open Id spec)
-[Architecture] (Architecture)
+* [Open Id spec] (Open Id spec)
+* [Architecture] (Architecture)
