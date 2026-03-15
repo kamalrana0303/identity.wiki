@@ -1,5 +1,0 @@
-* [Open Id spec] (OpenId spec)
-* [Architecture] (Architecture)
-* [Authorization Flow] (Authorization flow)
-* [Single Tenant Vs Multi Tenant (Optional)] (Single Tenant vs Multi Tenant)
-* [Code] (code)
