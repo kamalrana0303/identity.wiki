@@ -1,5 +1,5 @@
 ### OpenID spec
-
+[text](file:///Users/kamalrana03/Downloads/identity/wikki/img_7.png)
 ### Flow
   - When you are authenticated but don't have right authority.  
     ![img.png](wikki/img.png)
